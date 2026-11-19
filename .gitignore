@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.duckdb
+*.duckdb.wal
+data/*.csv
+target/
+logs/
+dbt_packages/
